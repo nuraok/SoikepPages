@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const pix = document.getElementById('pix');
     const mineIp = document.getElementById('mine-ip');
 
-    const seguidores = 444;
+    const seguidores = 743;
 
     function converterSeguidor() {
         let numberSize = seguidores.toString().length;
